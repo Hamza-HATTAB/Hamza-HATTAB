@@ -8,10 +8,6 @@ I build web applications, backend services, and AI-powered tools,
 with a particular focus on reliable systems, asynchronous
 processing, and AI security.
 
-I co-founded [AgentGuard Labs](https://agentguardlabs.com/),
-an AI security agency, where I built a diagnostic platform
-for evaluating AI agent behaviour and security risks.
-
 ## Selected Work
 
 ### [Full-Stack Operations Suite](https://github.com/Hamza-HATTAB/portfolio)
@@ -45,4 +41,3 @@ SAR image segmentation, drift modelling, and interactive maps.
 
 - **LinkedIn:** [linkedin.com/in/hamza-riadh-h](https://www.linkedin.com/in/hamza-riadh-h-44a297345/)
 - **Email:** hamza.riadh.htb@gmail.com
-- **Agency:** [agentguardlabs.com](https://agentguardlabs.com/)
